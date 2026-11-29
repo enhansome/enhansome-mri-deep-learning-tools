@@ -211,7 +211,7 @@
             "open_issues": 564,
             "owner": "Project-MONAI",
             "repo": "MONAI",
-            "stars": 8876,
+            "stars": 8878,
             "topics": [
               "deep-learning",
               "healthcare-imaging",
@@ -497,7 +497,7 @@
                 "open_issues": 20,
                 "owner": "bowang-lab",
                 "repo": "MedSAM",
-                "stars": 4459,
+                "stars": 4461,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:36:34.315Z"
@@ -572,7 +572,7 @@
                 "open_issues": 20,
                 "owner": "MIC-DKFZ",
                 "repo": "nnUNet",
-                "stars": 9083,
+                "stars": 9085,
                 "topics": [
                   "segmentation"
                 ]
@@ -602,7 +602,7 @@
                 "open_issues": 94,
                 "owner": "wasserth",
                 "repo": "TotalSegmentator",
-                "stars": 3197,
+                "stars": 3200,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:36:34.315Z"
@@ -623,7 +623,7 @@
                 "open_issues": 1,
                 "owner": "neuroneural",
                 "repo": "brainchop",
-                "stars": 660,
+                "stars": 659,
                 "topics": [
                   "3d-segmentation",
                   "brain-segmentation",
@@ -663,7 +663,7 @@
                 "open_issues": 139,
                 "owner": "Beckschen",
                 "repo": "TransUNet",
-                "stars": 3252,
+                "stars": 3251,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:36:34.315Z"
@@ -1232,7 +1232,7 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-28T12:04:01Z",
-            "open_issues": 637,
+            "open_issues": 638,
             "owner": "mne-tools",
             "repo": "mne-python",
             "stars": 3621,
@@ -1344,7 +1344,7 @@
             "open_issues": 20,
             "owner": "MIC-DKFZ",
             "repo": "nnUNet",
-            "stars": 9083,
+            "stars": 9085,
             "topics": [
               "segmentation"
             ]
@@ -1367,7 +1367,7 @@
             "open_issues": 18,
             "owner": "facebookresearch",
             "repo": "fastMRI",
-            "stars": 1539,
+            "stars": 1540,
             "topics": [
               "convolutional-neural-networks",
               "deep-learning",
@@ -1387,7 +1387,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:26:06.239Z",
+    "last_updated": "2026-11-29T14:28:11.967Z",
     "original_repository_info": {
       "archived": false,
       "description": "Resurces for MRI images processing and deep learning in 3D",
