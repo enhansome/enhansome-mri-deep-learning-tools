@@ -19,7 +19,7 @@
             "open_issues": 18,
             "owner": "AIM-KannLab",
             "repo": "BrainIAC",
-            "stars": 174,
+            "stars": 177,
             "topics": []
           },
           "first_seen": "2026-08-28T17:36:34.315Z"
@@ -40,7 +40,7 @@
             "open_issues": 5,
             "owner": "mazurowski-lab",
             "repo": "mri_foundation",
-            "stars": 104,
+            "stars": 105,
             "topics": []
           },
           "first_seen": "2026-08-28T17:36:34.315Z"
@@ -61,7 +61,7 @@
             "open_issues": 0,
             "owner": "MedARC-AI",
             "repo": "CortexMAE",
-            "stars": 58,
+            "stars": 61,
             "topics": []
           },
           "first_seen": "2026-08-28T17:36:34.315Z"
@@ -153,7 +153,7 @@
             "open_issues": 17,
             "owner": "vandijklab",
             "repo": "BrainLM",
-            "stars": 27,
+            "stars": 28,
             "topics": []
           },
           "first_seen": "2026-08-28T17:36:34.315Z"
@@ -176,11 +176,11 @@
             "id": 224148738,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-13T20:14:41Z",
-            "open_issues": 80,
+            "last_commit": "2026-12-22T19:16:18Z",
+            "open_issues": 105,
             "owner": "TorchIO-project",
             "repo": "torchio",
-            "stars": 2460,
+            "stars": 2466,
             "topics": [
               "augmentation",
               "data-augmentation",
@@ -207,11 +207,11 @@
             "id": 214485001,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T19:50:57Z",
-            "open_issues": 566,
+            "last_commit": "2026-12-20T16:03:14Z",
+            "open_issues": 655,
             "owner": "Project-MONAI",
             "repo": "MONAI",
-            "stars": 8890,
+            "stars": 8945,
             "topics": [
               "deep-learning",
               "healthcare-imaging",
@@ -236,11 +236,11 @@
             "id": 1235740,
             "language": "Python",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-12-02T09:39:59Z",
-            "open_issues": 280,
+            "last_commit": "2027-01-01T10:12:08Z",
+            "open_issues": 279,
             "owner": "nilearn",
             "repo": "nilearn",
-            "stars": 1462,
+            "stars": 1468,
             "topics": [
               "brain-connectivity",
               "brain-imaging",
@@ -267,11 +267,11 @@
             "id": 791352,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T04:11:32Z",
-            "open_issues": 175,
+            "last_commit": "2027-01-01T04:09:24Z",
+            "open_issues": 218,
             "owner": "nipy",
             "repo": "nibabel",
-            "stars": 809,
+            "stars": 812,
             "topics": [
               "afni-brik-head",
               "brain-imaging",
@@ -417,11 +417,11 @@
             "id": 20361729,
             "language": "Python",
             "license": "LGPL-3.0",
-            "last_commit": "2026-12-03T04:54:59Z",
-            "open_issues": 420,
+            "last_commit": "2026-12-22T20:04:07Z",
+            "open_issues": 425,
             "owner": "spinalcordtoolbox",
             "repo": "spinalcordtoolbox",
-            "stars": 274,
+            "stars": 276,
             "topics": [
               "mri",
               "neuroimage",
@@ -452,10 +452,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2025-07-11T22:49:02Z",
-                "open_issues": 17,
+                "open_issues": 18,
                 "owner": "bowang-lab",
                 "repo": "MedSAM2",
-                "stars": 747,
+                "stars": 758,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:36:34.315Z"
@@ -476,7 +476,7 @@
                 "open_issues": 20,
                 "owner": "Joey-S-Liu",
                 "repo": "MedSAM3",
-                "stars": 336,
+                "stars": 342,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:36:34.315Z"
@@ -494,10 +494,10 @@
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
                 "last_commit": "2025-05-07T13:36:16Z",
-                "open_issues": 20,
+                "open_issues": 21,
                 "owner": "bowang-lab",
                 "repo": "MedSAM",
-                "stars": 4463,
+                "stars": 4474,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:36:34.315Z"
@@ -518,7 +518,7 @@
                 "open_issues": 17,
                 "owner": "openmedlab",
                 "repo": "MedLSAM",
-                "stars": 525,
+                "stars": 524,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:36:34.315Z"
@@ -568,11 +568,11 @@
                 "id": 181846371,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T16:23:17Z",
-                "open_issues": 17,
+                "last_commit": "2026-12-28T09:23:26Z",
+                "open_issues": 33,
                 "owner": "MIC-DKFZ",
                 "repo": "nnUNet",
-                "stars": 9095,
+                "stars": 9213,
                 "topics": [
                   "segmentation"
                 ]
@@ -598,11 +598,11 @@
                 "id": 449681070,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T16:32:00Z",
-                "open_issues": 95,
+                "last_commit": "2026-12-22T12:49:53Z",
+                "open_issues": 105,
                 "owner": "wasserth",
                 "repo": "TotalSegmentator",
-                "stars": 3208,
+                "stars": 3290,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:36:34.315Z"
@@ -619,11 +619,11 @@
                 "id": 383217362,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-12-03T04:24:29Z",
-                "open_issues": 3,
+                "last_commit": "2026-12-25T16:39:57Z",
+                "open_issues": 1,
                 "owner": "neuroneural",
                 "repo": "brainchop",
-                "stars": 663,
+                "stars": 679,
                 "topics": [
                   "3d-segmentation",
                   "brain-segmentation",
@@ -663,7 +663,7 @@
                 "open_issues": 139,
                 "owner": "Beckschen",
                 "repo": "TransUNet",
-                "stars": 3251,
+                "stars": 3255,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:36:34.315Z"
@@ -684,7 +684,7 @@
                 "open_issues": 22,
                 "owner": "black0017",
                 "repo": "MedicalZooPytorch",
-                "stars": 1926,
+                "stars": 1927,
                 "topics": [
                   "3d-convolutional-network",
                   "brats2018",
@@ -750,7 +750,7 @@
                 "open_issues": 49,
                 "owner": "MIC-DKFZ",
                 "repo": "medicaldetectiontoolkit",
-                "stars": 1364,
+                "stars": 1366,
                 "topics": [
                   "3d-mask-rcnn",
                   "3d-models",
@@ -834,7 +834,7 @@
                 "open_issues": 23,
                 "owner": "deepmedic",
                 "repo": "deepmedic",
-                "stars": 1067,
+                "stars": 1066,
                 "topics": [
                   "convolutional-neural-networks",
                   "deep-learning",
@@ -919,11 +919,11 @@
             "id": 197020652,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T19:51:33Z",
-            "open_issues": 46,
+            "last_commit": "2026-12-31T15:40:06Z",
+            "open_issues": 47,
             "owner": "aramis-lab",
             "repo": "clinicadl",
-            "stars": 192,
+            "stars": 194,
             "topics": [
               "brain-imaging",
               "deep-learning",
@@ -1014,7 +1014,7 @@
             "open_issues": 0,
             "owner": "jibikbam",
             "repo": "CNN-3D-images-Tensorflow",
-            "stars": 267,
+            "stars": 266,
             "topics": [
               "3d",
               "classification",
@@ -1046,7 +1046,7 @@
             "open_issues": 16,
             "owner": "DLTK",
             "repo": "DLTK",
-            "stars": 1460,
+            "stars": 1459,
             "topics": [
               "cnn",
               "data-science",
@@ -1111,7 +1111,7 @@
             "open_issues": 2,
             "owner": "gongenhao",
             "repo": "GANCS",
-            "stars": 90,
+            "stars": 89,
             "topics": []
           },
           "first_seen": "2026-08-28T17:36:34.315Z"
@@ -1166,7 +1166,7 @@
             "open_issues": 63,
             "owner": "MIC-DKFZ",
             "repo": "TractSeg",
-            "stars": 272,
+            "stars": 273,
             "topics": []
           },
           "first_seen": "2026-08-28T17:36:34.315Z"
@@ -1183,11 +1183,11 @@
             "id": 505209,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T20:32:34Z",
-            "open_issues": 130,
+            "last_commit": "2027-01-01T19:56:04Z",
+            "open_issues": 139,
             "owner": "dipy",
             "repo": "dipy",
-            "stars": 854,
+            "stars": 870,
             "topics": [
               "bundles",
               "contextual-enhancement",
@@ -1231,11 +1231,11 @@
             "id": 1301584,
             "language": "Python",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-12-02T21:30:41Z",
-            "open_issues": 624,
+            "last_commit": "2027-01-02T02:38:09Z",
+            "open_issues": 692,
             "owner": "mne-tools",
             "repo": "mne-python",
-            "stars": 3624,
+            "stars": 3659,
             "topics": [
               "ecog",
               "eeg",
@@ -1269,7 +1269,7 @@
             "open_issues": 41,
             "owner": "nipy",
             "repo": "nipy",
-            "stars": 419,
+            "stars": 418,
             "topics": []
           },
           "first_seen": "2026-08-28T17:36:34.315Z"
@@ -1292,11 +1292,11 @@
             "id": 288774122,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-19T20:16:36Z",
-            "open_issues": 129,
+            "last_commit": "2026-12-18T14:05:34Z",
+            "open_issues": 134,
             "owner": "Project-MONAI",
             "repo": "tutorials",
-            "stars": 2597,
+            "stars": 2608,
             "topics": [
               "jupyter-notebook",
               "monai",
@@ -1340,11 +1340,11 @@
             "id": 181846371,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T16:23:17Z",
-            "open_issues": 17,
+            "last_commit": "2026-12-28T09:23:26Z",
+            "open_issues": 33,
             "owner": "MIC-DKFZ",
             "repo": "nnUNet",
-            "stars": 9095,
+            "stars": 9213,
             "topics": [
               "segmentation"
             ]
@@ -1367,7 +1367,7 @@
             "open_issues": 18,
             "owner": "facebookresearch",
             "repo": "fastMRI",
-            "stars": 1540,
+            "stars": 1542,
             "topics": [
               "convolutional-neural-networks",
               "deep-learning",
@@ -1387,7 +1387,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T05:25:54.270Z",
+    "last_updated": "2027-01-02T12:35:21.549Z",
     "original_repository_info": {
       "archived": false,
       "description": "Resurces for MRI images processing and deep learning in 3D",
